@@ -1,0 +1,88 @@
+/* Estilos Generales para el cuerpo (opcional, solo para centrar el ejemplo) */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* --- Estilos de la Tarjeta --- */
+
+.card {
+    /* Define el tamaño y el fondo de la tarjeta */
+    width: 300px; 
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Importante para que la imagen respete el borde redondeado */
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Pequeño efecto al pasar el mouse */
+}
+
+/* Contenedor de la Imagen */
+.card-image-container {
+    height: 180px; /* Altura fija para la imagen */
+    overflow: hidden;
+}
+
+.card-image {
+    /* Asegura que la imagen cubra el contenedor sin deformarse */
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+/* Cuerpo de la Tarjeta (Contenido de texto y botón) */
+.card-body {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-title {
+    color: #333;
+    font-size: 1.4em;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+/* Detalles (Fecha, Hora, Lugar) */
+.card-details {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.card-info {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.card-info i {
+    color: #007bff; /* Color para los iconos */
+    margin-right: 5px;
+}
+
+/* Botón "Ir al Evento" */
+.btn-go {
+    display: block; /* Ocupa todo el ancho */
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff; /* Color principal del botón */
+    color: white;
+    text-decoration: none; /* Elimina el subrayado del enlace */
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-sizing: border-box; /* Asegura que el padding no aumente el ancho */
+}
+
+.btn-go:hover {
+    background-color: #0056b3; /* Color más oscuro al pasar el mouse */
+}
